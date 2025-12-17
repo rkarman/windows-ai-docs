@@ -14,6 +14,9 @@ This article describes several ways that you can test and validate the registrat
 > [!NOTE]
 > **Some information relates to pre-released product, which may be substantially modified before it's commercially released. Microsoft makes no warranties, express or implied, with respect to the information provided here.**
 
+> [!NOTE]
+> **In order to test your MCP Server you need to deploy it. This limitation in the current version of MCP on Windows means that every time you do an update to your MCP Server you need to rebuild the full MSIX package and (re)deploy it before it can be launched and tested. Dynamic update of only the executable is not supported, meaning that 'F5' in Visual Studio does not work to test your update using MCP on Windows.**
+
 ## Test that the MCP functions work correctly
 
 After building your MCP server into a binary executable, you can test out its functionality using the MCP inspector, a browser-based interface for interacting with an MCP server. This tool requires that NodeJS is installed on your device. To install NodeJS using WinGet, use the following command:
